@@ -73,7 +73,9 @@ The structure is:
 ---
 
 ## How to make a Scene
-Its recommended you duplicate an existing example map (Like Water Park or Mario Circuit) as those are configured
+Its recommended you duplicate an existing example map (Like Water Park or Mario Circuit) as those are configured.
+
+Water Part has both Gliders and Propellers but Mario Circuit has AI but lacks the Propellers
 > In the future after the codebase has been refactored this won't be a requirement
 
 ---
