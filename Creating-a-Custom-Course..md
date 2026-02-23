@@ -1,6 +1,7 @@
 ## BEFORE GETTING STARTED
 * Clone the repository.
 * Make sure you have the correct version of Unity installed.
+* It is expect you know how the basics of how Unity works (Making scenes, setting up materials, importing models etc)
 
 ---
 
@@ -74,6 +75,11 @@ The structure is:
 ## How to make a Scene
 Its recommended you duplicate an existing example map (Like Water Park or Mario Circuit) as those are configured
 > In the future after the codebase has been refactored this won't be a requirement
+
+---
+
+## Importing custom models
+You can just drag the models from your file explorer into the project window and Unity will import them
 
 ---
 
