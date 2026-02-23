@@ -1,5 +1,5 @@
 ## BEFORE GETTING STARTED
-* Clone the repository.
+* Follow the setup instructions located on the project readme.
 * Make sure you have the correct version of Unity installed.
 * It is expected you know how the basics of how Unity works (Making scenes, setting up materials, importing models etc)
 
