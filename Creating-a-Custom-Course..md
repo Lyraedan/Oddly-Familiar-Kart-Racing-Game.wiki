@@ -98,3 +98,14 @@ If `.assets` and `.scene` are set up correctly, it will build them to: `Mods/Cou
 > If a build fails, an error or warning will appear in the console.
 
 Finally load up the game and once the maps are loaded in they'll appear in the course selection menu
+
+---
+
+## Sharing your Map!
+
+After building in Unity's base directory (Where `Assets` is) You'll see a `Mods` folder inside `Mods/Courses` you will see 4 new files.
+
+The 2 scene and assets bundles but also 2 manifest files.
+
+Simply package those up and send them to your friends.
+> In the future Mod.IO will be integrated into Release builds and a `Upload Mod` will be added to the `Mod Tools` and you'll be able to do it straight from Unity and people will be able to view / download them straight from the game
