@@ -71,6 +71,12 @@ The structure is:
 
 ---
 
+## How to make a Scene
+Its recommended you duplicate an existing example map (Like Water Park or Mario Circuit) as those are configured
+> In the future after the codebase has been refactored this won't be a requirement
+
+---
+
 ## How to Build
 
 At the top of the Unity Editor, you will see **Mod Tools**. The available options are:
