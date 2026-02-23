@@ -48,13 +48,13 @@ The structure is:
 ### Example Folder Structure
 * Assets/
 
-* Map Model.fbx
+  * Map Model.fbx
 
-* Map Textures.png
+  * Map Textures.png
 
-* Map Materials.mat
+  * Map Materials.mat
 
-  ...
+    ...
 
 * MyCoolScene.unity
 
