@@ -40,14 +40,14 @@ The structure is:
    * Set the **Bundle Name** to the bundle you just created.
 
 4. For organization:
-   * Create a new folder called `"Assets"`.
+   * Create a new folder called `"<MapName>Assets"`.
    * Set its **Bundle Name** to the new bundle.
    * Set its **Variant** to `"assets"`.  
      > This folder will hold your map models, materials, textures, etc.  
      > Even though the folder has the `"assets"` variant, you still need to assign the variant to each file manually.
 
 ### Example Folder Structure
-* Assets/
+* MyCoolSceneAssets/
 
   * Map Model.fbx
 
