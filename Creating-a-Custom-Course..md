@@ -1,7 +1,7 @@
 ## BEFORE GETTING STARTED
 * Clone the repository.
 * Make sure you have the correct version of Unity installed.
-* It is expect you know how the basics of how Unity works (Making scenes, setting up materials, importing models etc)
+* It is expected you know how the basics of how Unity works (Making scenes, setting up materials, importing models etc)
 
 ---
 
