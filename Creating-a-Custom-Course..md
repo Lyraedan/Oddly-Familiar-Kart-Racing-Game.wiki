@@ -3,6 +3,8 @@
 * Make sure you have the correct version of Unity installed (this can be found on the project readme).
 * It is expected you know how the basics of how Unity works (Making scenes, setting up materials, importing models etc)
 
+# I am in the process of streamlining the level creation progress so use a existing map as your template (for now)
+
 ---
 
 ## How They Work
